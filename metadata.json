@@ -1,0 +1,5 @@
+{
+  "name": "Gemini RPG Studio",
+  "description": "A comprehensive web-based RPG toolkit featuring a tilemap editor, event system, and runtime engine for rapid prototyping and game creation.",
+  "requestFramePermissions": []
+}
